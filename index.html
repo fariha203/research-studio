@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A guided research-learning workspace for students, from first question to finished study.">
+<title>Research Studio — Learn by doing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<aside id="sidebar">
+<div class="brand"><span class="brand-mark"><span></span><span></span><span></span></span><div>Research<span class="brand-accent">Studio</span><small>LEARN BY DOING</small></div></div>
+<div class="nav-area" id="nav"></div>
+<div class="sidebar-foot"><div class="side-progress"><div class="flex between"><strong>Your journey</strong><span id="side-percent">0%</span></div><div class="progress"><i id="side-bar"></i></div><small id="side-lessons">0 of 56 lessons complete</small></div><button class="nav-button" onclick="go('settings')"><span class="nav-icon">⚙</span> Data & settings</button></div>
+</aside>
+<div class="main">
+<header class="topbar"><button id="mobile-toggle" class="icon-button" aria-label="Toggle navigation" onclick="document.body.classList.toggle('menu-open')">☰</button><div id="breadcrumb">Learning workspace <span>/</span> Overview</div><div class="top-right"><span class="save-status"><i></i> Saved on this device</span><button class="avatar" onclick="go('settings')" aria-label="Settings">R</button></div></header>
+<main id="view" tabindex="-1"></main><footer>Research Studio · Make evidence your habit.</footer>
+</div>
+</div>
+<div class="overlay" id="overlay" onclick="if(event.target===this)closeModal()"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="flex between"><h2 id="modal-title"></h2><button class="icon-button" onclick="closeModal()" aria-label="Close">×</button></div><div id="modal-body"></div></section></div>
+<div id="toast" role="status"></div>
+<script src="content.js"></script><script src="bangla.js"></script><script src="daily-resources.js"></script><script src="daily-practice.js"></script><script src="app.js"></script>
+</body></html>
